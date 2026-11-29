@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore R. Dedeepya's work in full-stack development, interface design, natural language processing, and computer vision.">
+  <meta name="theme-color" content="#100d17">
+  <title>R. Dedeepya — Developer &amp; Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const theme = localStorage.getItem('portfolio-theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="#hero" aria-label="R. Dedeepya, home">
+        <span class="brand__mark" aria-hidden="true">rd<span>.</span></span>
+        <span class="brand__name">R. Dedeepya</span>
+      </a>
+      <ul class="nav__links" id="nav-links">
+        <li><a class="nav__link" href="#projects">Work</a></li>
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#skills">Skills</a></li>
+        <li><a class="nav__link" href="#experience">Experience</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Light theme" aria-pressed="false" hidden><span aria-hidden="true">◐</span></button>
+        <a class="button button--small button--outline" href="#contact">Get in touch</a>
+        <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links" hidden><span aria-hidden="true"></span></button>
+      </div>
+    </nav>
+    <div class="read-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="hero" aria-labelledby="hero-heading">
+      <div class="wrap">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow hero__location"><span class="location-dot" aria-hidden="true"></span>Bengaluru, India</p>
+            <h1 id="hero-heading">Dedeepya<span>.</span></h1>
+            <p class="hero__role">Developer <em>&amp; designer.</em></p>
+            <p class="hero__description">I build full-stack web apps and design their interfaces. I also experiment with natural language processing and computer vision.</p>
+            <div class="hero__actions">
+              <a class="button button--accent" href="#projects">Explore my work</a>
+              <a class="button button--outline" href="https://github.com/Entertext-006">GitHub</a>
+            </div>
+          </div>
+          <div class="hero-art" id="hero-art" aria-hidden="true">
+            <div class="hero-art__grid"></div>
+            <div class="hero-art__rings"></div>
+            <div class="hero-art__fallback"></div>
+            <canvas class="hero-art__canvas" id="hero-canvas"></canvas>
+            <span class="hero-art__corner hero-art__corner--top"></span>
+            <span class="hero-art__corner hero-art__corner--bottom"></span>
+            <span class="hero-art__spark">✦</span>
+            <span class="hero-art__dot"></span>
+          </div>
+        </div>
+        <div class="hero__footer">
+          <a class="hero__next" href="#projects"><span aria-hidden="true"></span>Selected work</a>
+          <button class="motion-toggle" id="motion-toggle" type="button" hidden>Pause animation</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section work" id="projects" aria-labelledby="projects-heading">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <h2 id="projects-heading">Selected <em>work.</em></h2>
+          <a class="text-link" href="https://github.com/Entertext-006?tab=repositories">All GitHub repositories</a>
+        </div>
+        <div class="work__tools" id="project-tools" hidden>
+          <div class="filters" id="project-filters" role="group" aria-label="Filter projects by category"></div>
+          <p class="work__count" id="project-count" role="status"></p>
+        </div>
+
+        <div class="projects-grid" id="project-grid">
+          <!-- To add a project, copy an article. The filters use the category in project-card__meta. -->
+          <article class="project-card" data-accent="lime">
+            <div class="project-card__art" aria-hidden="true">
+              <div class="project-card__visual">
+                <span class="project-card__visual-line">LIVENESS CHECK</span>
+                <span class="project-card__visual-main">LIVE</span>
+                <span class="project-card__visual-line">CAMPUS ACCESS</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__meta">Computer vision</p>
+              <h3>HID Campus Access</h3>
+              <p class="project-card__description">A hackathon prototype that pairs face liveness checks with barcode-based student verification and offline campus access rules.</p>
+              <ul class="tag-list" aria-label="Technologies"><li>AWS Rekognition</li><li>Computer vision</li><li>Barcode scanning</li></ul>
+              <div class="project-card__links">
+                <a class="text-link" href="https://github.com/Entertext-006/HID-face-anti-spoofing" aria-label="Source code for HID Campus Access">Source code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-accent="pink">
+            <div class="project-card__art" aria-hidden="true">
+              <div class="project-card__visual">
+                <span class="project-card__visual-line">WHAT WOULD YOU LIKE TO KNOW?</span>
+                <span class="project-card__visual-main">SELECT *</span>
+                <span class="project-card__visual-line">NATURAL LANGUAGE TO SQL</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__meta">Backend</p>
+              <h3>NLP to SQL Converter</h3>
+              <p class="project-card__description">A Python and Flask tool that turns plain-English questions into SQL and displays the query results.</p>
+              <ul class="tag-list" aria-label="Technologies"><li>Python</li><li>Flask</li><li>NLP</li><li>SQL</li></ul>
+              <div class="project-card__links">
+                <a class="text-link" href="https://github.com/Entertext-006/nlp-sql-generation" aria-label="Source code for NLP to SQL Converter">Source code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-accent="lilac">
+            <div class="project-card__art" aria-hidden="true">
+              <div class="project-card__visual">
+                <span class="project-card__visual-line">WEBCAM INPUT</span>
+                <span class="project-card__visual-main">◌</span>
+                <span class="project-card__visual-line">CONTOUR DETECTION</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__meta">Computer vision</p>
+              <h3>Hand Gesture Recognition</h3>
+              <p class="project-card__description">A real-time webcam app that recognizes hand gestures using contours and convex hulls, then displays a matching image.</p>
+              <ul class="tag-list" aria-label="Technologies"><li>Python</li><li>OpenCV</li><li>Contour detection</li></ul>
+            </div>
+          </article>
+
+          <article class="project-card" data-accent="blue">
+            <div class="project-card__art" aria-hidden="true">
+              <div class="project-card__visual">
+                <span class="project-card__visual-line">ICON LIBRARY</span>
+                <span class="project-card__visual-main">✶ ◇ ⊞</span>
+                <span class="project-card__visual-line">REUSABLE COMPONENTS</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__meta">Frontend</p>
+              <h3>Custom JS Icon Library</h3>
+              <p class="project-card__description">A reusable icon library designed in Figma and built with JavaScript and CSS for a consistent visual style.</p>
+              <ul class="tag-list" aria-label="Technologies"><li>JavaScript</li><li>CSS</li><li>Figma</li></ul>
+            </div>
+          </article>
+
+          <article class="project-card" data-accent="lime">
+            <div class="project-card__art" aria-hidden="true">
+              <div class="project-card__visual">
+                <span class="project-card__visual-line">REACT COMPONENTS</span>
+                <span class="project-card__visual-main">&lt;Cards /&gt;</span>
+                <span class="project-card__visual-line">COMPONENT STUDY</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__meta">Frontend</p>
+              <h3>React Diaries</h3>
+              <p class="project-card__description">A React experiment in building a card-based page from reusable header, card, and footer components.</p>
+              <ul class="tag-list" aria-label="Technologies"><li>React</li><li>Vite</li><li>JavaScript</li></ul>
+              <div class="project-card__links">
+                <a class="text-link" href="https://github.com/Entertext-006/react_diaries" aria-label="Source code for React Diaries">Source code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-accent="pink">
+            <div class="project-card__art" aria-hidden="true">
+              <div class="project-card__visual">
+                <span class="project-card__visual-line">VALENTINE INTERACTION</span>
+                <span class="project-card__visual-main">♡</span>
+                <span class="project-card__visual-line">CSS + JAVASCRIPT</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__meta">Frontend</p>
+              <h3>Will You Say Yes?</h3>
+              <p class="project-card__description">A playful Valentine’s page with animated hearts and a celebration screen, built with plain HTML, CSS, and JavaScript.</p>
+              <ul class="tag-list" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="project-card__links">
+                <a class="text-link" href="https://github.com/Entertext-006/Say-yes" aria-label="Source code for Will You Say Yes?">Source code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="wrap about__grid">
+        <div class="reveal">
+          <p class="eyebrow">About me</p>
+          <h2 id="about-heading">I build for <em>the web.</em></h2>
+          <p class="about__lead">I’m a BCA student at PES University. I like working across the stack, from sketching an interface in Figma to designing the database behind it.</p>
+          <p>Outside of class, I tinker with Python, NLP, and computer vision projects. My cats are usually somewhere near the keyboard.</p>
+        </div>
+        <dl class="facts reveal">
+          <div><dt>Based in</dt><dd>Bengaluru, India</dd></div>
+          <div><dt>Education</dt><dd>BCA, PES University</dd></div>
+          <div><dt>CGPA</dt><dd>8.67 / 10</dd></div>
+          <div><dt>Languages</dt><dd>English, Kannada, Tamil</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills" aria-labelledby="skills-heading">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <h2 id="skills-heading">Tools &amp; <em>skills.</em></h2>
+        </div>
+        <div class="skills__grid">
+          <article class="skill-group reveal">
+            <h3>Frontend &amp; design</h3>
+            <ul class="tag-list"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Figma</li></ul>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Backend &amp; data</h3>
+            <ul class="tag-list"><li>Python</li><li>PHP</li><li>SQL</li><li>MongoDB</li></ul>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Other tools &amp; areas</h3>
+            <ul class="tag-list"><li>C</li><li>OpenCV</li><li>NLP</li><li>Git</li><li>GitHub</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience" aria-labelledby="experience-heading">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <h2 id="experience-heading">Experience.</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <p class="eyebrow">2025 · Internship</p>
+            <div><h3>Software Developer Intern</h3><p class="timeline__place">GOAVEGA, Bengaluru</p><p>Built and debugged features across frontend and backend codebases and took part in code reviews.</p></div>
+          </li>
+          <li class="timeline__item reveal">
+            <p class="eyebrow">2024–present · Education</p>
+            <div><h3>Bachelor of Computer Applications</h3><p class="timeline__place">PES University, Bengaluru</p><p>Studying full-stack development, databases, algorithms, and UI/UX design, with projects in Python, NLP, and computer vision.</p></div>
+          </li>
+          <li class="timeline__item reveal">
+            <p class="eyebrow">Certifications</p>
+            <div><h3>Technical certifications</h3><p class="timeline__place">Infosys Springboard &amp; Udemy</p><p>HTML5, CSS3, and JavaScript at Infosys Springboard. Cybersecurity Basics and SQL Basics on Udemy.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="wrap contact__grid">
+        <div class="reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-heading">Let’s <em>talk.</em></h2>
+          <p class="contact__intro">Have a project in mind or just want to say hi? I’m open to new opportunities.</p>
+          <ul class="contact__links">
+            <li><a class="text-link" id="direct-email" href="mailto:dedeepya944@gmail.com">dedeepya944@gmail.com</a></li>
+            <li><a class="text-link" href="tel:+919483606458">+91 94836 06458</a></li>
+            <li><a class="text-link" href="https://github.com/Entertext-006">GitHub</a></li>
+          </ul>
+        </div>
+        <form class="contact-form reveal" id="contact-form" action="https://formsubmit.co/dedeepya944@gmail.com" method="post" aria-labelledby="contact-heading">
+          <div class="form-row">
+            <label for="name">Name
+              <input id="name" name="name" autocomplete="name" maxlength="100" required>
+              <span class="field-error" id="name-error" hidden></span>
+            </label>
+            <label for="email">Email
+              <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+              <span class="field-error" id="email-error" hidden></span>
+            </label>
+          </div>
+          <label for="subject">Subject
+            <input id="subject" name="subject" maxlength="150" required>
+            <span class="field-error" id="subject-error" hidden></span>
+          </label>
+          <label for="message">Message
+            <textarea id="message" name="message" rows="5" maxlength="3000" required></textarea>
+            <span class="field-error" id="message-error" hidden></span>
+          </label>
+          <input name="_honey" type="text" tabindex="-1" autocomplete="off" hidden>
+          <input name="_subject" type="hidden" value="New message from your portfolio">
+          <div class="form-actions">
+            <button class="button button--accent" type="submit">Send message</button>
+            <a class="text-link" id="email-fallback" hidden>Email this message</a>
+          </div>
+          <p class="form-status" id="form-status" role="status" aria-atomic="true"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>© 2026 R. Dedeepya</p>
+      <a class="text-link" id="back-to-top" href="#hero">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
